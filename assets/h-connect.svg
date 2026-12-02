@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="78" viewBox="0 0 900 78" role="img">
+<defs></defs>
+
+<text x="2" y="24" font-family="Consolas, 'SF Mono', Menlo, 'Courier New', monospace" font-size="12" fill="#60a5fa" letter-spacing="1">inference</text>
+<text x="0" y="60" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="30" font-weight="800" fill="#60a5fa">Let's connect</text>
+<line x1="0" y1="72" x2="900" y2="72" stroke="#1f2a35" stroke-width="1.5"/>
+<line x1="0" y1="72" x2="150" y2="72" stroke="#60a5fa" stroke-width="2.5"/>
+<circle cx="150" cy="72" r="4" fill="#60a5fa">
+  <animate attributeName="cx" values="150;892;150" dur="9s" repeatCount="indefinite"/>
+</circle>
+
+</svg>
