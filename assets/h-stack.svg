@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="78" viewBox="0 0 900 78" role="img">
+<defs></defs>
+
+<text x="2" y="24" font-family="Consolas, 'SF Mono', Menlo, 'Courier New', monospace" font-size="12" fill="#818cf8" letter-spacing="1">layer_02 · hidden</text>
+<text x="0" y="60" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="30" font-weight="800" fill="#818cf8">Tech stack</text>
+<line x1="0" y1="72" x2="900" y2="72" stroke="#1f2a35" stroke-width="1.5"/>
+<line x1="0" y1="72" x2="150" y2="72" stroke="#818cf8" stroke-width="2.5"/>
+<circle cx="150" cy="72" r="4" fill="#818cf8">
+  <animate attributeName="cx" values="150;892;150" dur="9s" repeatCount="indefinite"/>
+</circle>
+
+</svg>
