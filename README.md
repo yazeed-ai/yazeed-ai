@@ -1,4 +1,4 @@
-# Hi, I'm Yazeed Abdel-Hafez 👋
+# Hi, I'm Yazeed Abdelhafez 👋
 
 AI graduate from **Al-Zaytoonah University of Jordan**, focused on
 Machine Learning and Deep Learning, and passionate about turning
