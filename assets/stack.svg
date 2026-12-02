@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="304" viewBox="0 0 900 304" role="img">
+<defs></defs>
+<rect x="0.5" y="0.5" width="899" height="303" rx="14" fill="#111820" stroke="#1f2a35"/><g transform="translate(0,16)"><line x1="174.0" y1="87.0" x2="201.0" y2="87.0" stroke="#1f2a35" stroke-width="1"/>
+<line x1="349.0" y1="87.0" x2="376.0" y2="87.0" stroke="#1f2a35" stroke-width="1"/>
+<line x1="349.0" y1="87.0" x2="376.0" y2="133.0" stroke="#1f2a35" stroke-width="1"/>
+<line x1="524.0" y1="87.0" x2="551.0" y2="87.0" stroke="#1f2a35" stroke-width="1"/>
+<line x1="524.0" y1="87.0" x2="551.0" y2="133.0" stroke="#1f2a35" stroke-width="1"/>
+<line x1="524.0" y1="87.0" x2="551.0" y2="179.0" stroke="#1f2a35" stroke-width="1"/>
+<line x1="524.0" y1="133.0" x2="551.0" y2="87.0" stroke="#1f2a35" stroke-width="1"/>
+<line x1="524.0" y1="133.0" x2="551.0" y2="133.0" stroke="#1f2a35" stroke-width="1"/>
+<line x1="524.0" y1="133.0" x2="551.0" y2="179.0" stroke="#1f2a35" stroke-width="1"/>
+<line x1="699.0" y1="87.0" x2="726.0" y2="87.0" stroke="#1f2a35" stroke-width="1"/>
+<line x1="699.0" y1="87.0" x2="726.0" y2="133.0" stroke="#1f2a35" stroke-width="1"/>
+<line x1="699.0" y1="87.0" x2="726.0" y2="179.0" stroke="#1f2a35" stroke-width="1"/>
+<line x1="699.0" y1="87.0" x2="726.0" y2="225.0" stroke="#1f2a35" stroke-width="1"/>
+<line x1="699.0" y1="133.0" x2="726.0" y2="87.0" stroke="#1f2a35" stroke-width="1"/>
+<line x1="699.0" y1="133.0" x2="726.0" y2="133.0" stroke="#1f2a35" stroke-width="1"/>
+<line x1="699.0" y1="133.0" x2="726.0" y2="179.0" stroke="#1f2a35" stroke-width="1"/>
+<line x1="699.0" y1="133.0" x2="726.0" y2="225.0" stroke="#1f2a35" stroke-width="1"/>
+<line x1="699.0" y1="179.0" x2="726.0" y2="87.0" stroke="#1f2a35" stroke-width="1"/>
+<line x1="699.0" y1="179.0" x2="726.0" y2="133.0" stroke="#1f2a35" stroke-width="1"/>
+<line x1="699.0" y1="179.0" x2="726.0" y2="179.0" stroke="#1f2a35" stroke-width="1"/>
+<line x1="699.0" y1="179.0" x2="726.0" y2="225.0" stroke="#1f2a35" stroke-width="1"/>
+<text x="100.0" y="22" font-family="Consolas, 'SF Mono', Menlo, 'Courier New', monospace" font-size="11" fill="#a78bfa" text-anchor="middle" letter-spacing="1">LAYER 1</text><text x="100.0" y="46" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#e6edf3" text-anchor="middle">Language</text>
+<rect x="26.0" y="70" width="148" height="34" rx="17.0" fill="#a78bfa" fill-opacity="0.08" stroke="#a78bfa" stroke-opacity="0.45"/><circle cx="44.0" cy="87.0" r="4" fill="#a78bfa"/><text x="108.0" y="92.0" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="14" fill="#e6edf3" text-anchor="middle">Python</text>
+<text x="275.0" y="22" font-family="Consolas, 'SF Mono', Menlo, 'Courier New', monospace" font-size="11" fill="#818cf8" text-anchor="middle" letter-spacing="1">LAYER 2</text><text x="275.0" y="46" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#e6edf3" text-anchor="middle">Machine Learning</text>
+<rect x="201.0" y="70" width="148" height="34" rx="17.0" fill="#818cf8" fill-opacity="0.08" stroke="#818cf8" stroke-opacity="0.45"/><circle cx="219.0" cy="87.0" r="4" fill="#818cf8"/><text x="283.0" y="92.0" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="14" fill="#e6edf3" text-anchor="middle">scikit-learn</text>
+<text x="450.0" y="22" font-family="Consolas, 'SF Mono', Menlo, 'Courier New', monospace" font-size="11" fill="#fbbf24" text-anchor="middle" letter-spacing="1">LAYER 3</text><text x="450.0" y="46" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#e6edf3" text-anchor="middle">Deep Learning</text>
+<rect x="376.0" y="70" width="148" height="34" rx="17.0" fill="#fbbf24" fill-opacity="0.08" stroke="#fbbf24" stroke-opacity="0.45"/><circle cx="394.0" cy="87.0" r="4" fill="#fbbf24"/><text x="458.0" y="92.0" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="14" fill="#e6edf3" text-anchor="middle">TensorFlow</text>
+<rect x="376.0" y="116" width="148" height="34" rx="17.0" fill="#fbbf24" fill-opacity="0.08" stroke="#fbbf24" stroke-opacity="0.45"/><circle cx="394.0" cy="133.0" r="4" fill="#fbbf24"/><text x="458.0" y="138.0" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="14" fill="#e6edf3" text-anchor="middle">PyTorch</text>
+<text x="625.0" y="22" font-family="Consolas, 'SF Mono', Menlo, 'Courier New', monospace" font-size="11" fill="#c084fc" text-anchor="middle" letter-spacing="1">LAYER 4</text><text x="625.0" y="46" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#e6edf3" text-anchor="middle">Data</text>
+<rect x="551.0" y="70" width="148" height="34" rx="17.0" fill="#c084fc" fill-opacity="0.08" stroke="#c084fc" stroke-opacity="0.45"/><circle cx="569.0" cy="87.0" r="4" fill="#c084fc"/><text x="633.0" y="92.0" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="14" fill="#e6edf3" text-anchor="middle">NumPy</text>
+<rect x="551.0" y="116" width="148" height="34" rx="17.0" fill="#c084fc" fill-opacity="0.08" stroke="#c084fc" stroke-opacity="0.45"/><circle cx="569.0" cy="133.0" r="4" fill="#c084fc"/><text x="633.0" y="138.0" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="14" fill="#e6edf3" text-anchor="middle">Pandas</text>
+<rect x="551.0" y="162" width="148" height="34" rx="17.0" fill="#c084fc" fill-opacity="0.08" stroke="#c084fc" stroke-opacity="0.45"/><circle cx="569.0" cy="179.0" r="4" fill="#c084fc"/><text x="633.0" y="184.0" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="14" fill="#e6edf3" text-anchor="middle">Matplotlib</text>
+<text x="800.0" y="22" font-family="Consolas, 'SF Mono', Menlo, 'Courier New', monospace" font-size="11" fill="#60a5fa" text-anchor="middle" letter-spacing="1">LAYER 5</text><text x="800.0" y="46" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#e6edf3" text-anchor="middle">Tools</text>
+<rect x="726.0" y="70" width="148" height="34" rx="17.0" fill="#60a5fa" fill-opacity="0.08" stroke="#60a5fa" stroke-opacity="0.45"/><circle cx="744.0" cy="87.0" r="4" fill="#60a5fa"/><text x="808.0" y="92.0" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="14" fill="#e6edf3" text-anchor="middle">Git</text>
+<rect x="726.0" y="116" width="148" height="34" rx="17.0" fill="#60a5fa" fill-opacity="0.08" stroke="#60a5fa" stroke-opacity="0.45"/><circle cx="744.0" cy="133.0" r="4" fill="#60a5fa"/><text x="808.0" y="138.0" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="14" fill="#e6edf3" text-anchor="middle">GitHub</text>
+<rect x="726.0" y="162" width="148" height="34" rx="17.0" fill="#60a5fa" fill-opacity="0.08" stroke="#60a5fa" stroke-opacity="0.45"/><circle cx="744.0" cy="179.0" r="4" fill="#60a5fa"/><text x="808.0" y="184.0" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="14" fill="#e6edf3" text-anchor="middle">Jupyter</text>
+<rect x="726.0" y="208" width="148" height="34" rx="17.0" fill="#60a5fa" fill-opacity="0.08" stroke="#60a5fa" stroke-opacity="0.45"/><circle cx="744.0" cy="225.0" r="4" fill="#60a5fa"/><text x="808.0" y="230.0" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="14" fill="#e6edf3" text-anchor="middle">Google Colab</text></g>
+</svg>
